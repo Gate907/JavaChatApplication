@@ -49,8 +49,3 @@ Chat Dashboard
 Messaging + Emojis
 
 File Sharing with Previews
-
-
-This project is licensed under the MIT License – feel free to use, modify, and distribute.
-
-👉 Would you like me to generate this as a README.md file so you can directly drop it into your GitHub repo?
